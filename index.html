@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listas</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<style>
+    button {
+        margin: 10px;
+        font-size: 20px;
+        padding: 10px;
+    }
+
+    div#lista {
+        margin-top: 20px;
+        max-width: 90%;
+        border-radius: 5px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        justify-self: center;
+    }
+
+    div#item {
+        padding: 10px;
+    }
+
+    img {
+        width: 300px;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    p {
+        font-size: 40px;
+    }
+</style>
+<body>
+    <header class="header">
+        <h1 class="logo">Lista de <span>DESENHOS</span></h1>
+    </header>
+
+
+
+    <div class="form-filme">
+        <p>Cadastrar Desenho</p>
+        <input type="text" id="nome" placeholder="Nome do Desenho">
+        <input type="text" id="url" placeholder="URL da Imagem">
+        <input type="text" id="link" placeholder="Link do Youtube">
+    </div>
+    
+    
+
+    
+
+    <div class="topo">
+        <h2>
+            Ações Do Sistema
+        </h2>
+    </div>
+
+
+    <div class="botoes">
+        <button onclick="contar()">Contar</button>
+        <button onclick="verificarseexiste()">Verificar se Existe</button>
+        <button onclick="adicionarFinal()">Adicionar ao Final</button>
+        <button onclick="adicionarComeco()">Adicionar no Começo</button>
+        <button onclick="removerUltimo()">Remover o Último</butto>
+        <button onclick="removerPrimeiro()">Remover o Primeiro</button>     
+    </div>
+
+
+     
+
+    <div class="grid-filmes" id="lista"></div>
+
+    <p id="mensagem">Sem itens na lista</p>
+</body>
+<script src="index.js"></script>
+</html>
+
